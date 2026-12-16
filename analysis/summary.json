@@ -1,0 +1,133 @@
+{
+  "dataset_executions": 243,
+  "benchmarks": 27,
+  "counts": {
+    "released_pushdown_equal": 176,
+    "released_pushdown_both_empty": 18,
+    "integration_repair_equal": 221,
+    "integration_repair_both_empty": 18,
+    "released_pushdown_mismatch": 67,
+    "integration_repair_mismatch": 22
+  },
+  "paired_fixes": 59,
+  "paired_regressions": 14,
+  "per_benchmark": {
+    "20Nov_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "20Nov_2": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "20Nov_3": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "20Nov_4": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada1_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada1_2": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada1_3": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada1_4": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada3_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada3_2": {
+      "released_pushdown_equal": 1,
+      "integration_repair_equal": 1,
+      "released_pushdown_mismatch": 8,
+      "integration_repair_mismatch": 8
+    },
+    "Ada3_3": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada3_4": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Ada3_5": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Basket_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Basket_2": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Basket_3": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Basket_4": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Chicago_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Chicago_2": {
+      "released_pushdown_equal": 9,
+      "integration_repair_mismatch": 5,
+      "integration_repair_equal": 4
+    },
+    "Chicago_3": {
+      "released_pushdown_mismatch": 5,
+      "integration_repair_equal": 9,
+      "released_pushdown_equal": 4
+    },
+    "Flaredown1_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_mismatch": 9
+    },
+    "Flaredown1_2": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Flaredown1_3": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "Flaredown1_4": {
+      "released_pushdown_mismatch": 9,
+      "integration_repair_equal": 9
+    },
+    "Jdata_1": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Jdata_2": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    },
+    "Jdata_3": {
+      "released_pushdown_equal": 9,
+      "integration_repair_equal": 9
+    }
+  },
+  "independently_reexecuted": true,
+  "authored_scaled_inputs": true,
+  "population_confidence_interval": null,
+  "scope": "Pinned released pandas integration expressions under scaled generator; not full Pusharoo synthesis or source100millionrow performance replication",
+  "timing_claim": "Descriptive only; no timing inference during concurrent molecular work"
+}

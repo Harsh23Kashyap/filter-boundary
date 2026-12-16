@@ -1,0 +1,7 @@
+Pre-collection compile-only check failed: TypeError: required field "lineno" missing from expr.
+Cause: AST generation adapter inserted replacement row/seed constants after missing-location repair.
+No INPUTS.json or STUDY_FREEZE.json was produced, no freeze commit existed, and no first-results directory was created.
+The shell continued into Git setup because it lacked set -e. Those operations failed without a commit; the attempted collector refused the missing freeze.
+Correction before measurement: repair source locations after all AST transformations, then rerun the compile-only fixtures. Original upstream files remain unchanged.
+
+Second compile-only check: ValueError: None disallowed in statement list. Removing the Parquet-write statement left a None element in the replacement fresh-generation branch. Filter removed nodes before compiling. No measurement or freeze existed at this failure.

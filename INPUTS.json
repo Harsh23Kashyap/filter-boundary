@@ -1,0 +1,124 @@
+{
+  "benchmarks": [
+    {
+      "path": "upstream/benchmarks/pandas/20Nov_1.py",
+      "sha256": "55b16c9610424c29ef5c94586850acdd6953bcac2fc3ec34afdfc6149cb173ad"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/20Nov_2.py",
+      "sha256": "6825352ff31376df8cdb24c0942f606978bd4a616cf39a1c6f5e19ef1daf18ae"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/20Nov_3.py",
+      "sha256": "7a70405065adb7efd7ae3c1a0b81cb46c519b83234819acfea2eea41a9f04fa6"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/20Nov_4.py",
+      "sha256": "5d3633015dc96797e863bf214cae79ded8d0df490cd68f4377f6ed8d7f0f828f"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada1_1.py",
+      "sha256": "8865d521b4bf410eae15f0dc05502d257b8fd86b7cebc238c9781466cbd54261"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada1_2.py",
+      "sha256": "de0b40a1d80379b5291dfd4a5dec96bb837550c627ae6f7ae494deb813ba38f3"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada1_3.py",
+      "sha256": "678b20d602d2afd57b8fb2880e66e9001c472bc07ef6a8994f773a41c3b61c60"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada1_4.py",
+      "sha256": "14fb8b443024e3352704c974b52c869e2893fbad835ecc77210bde24d5dc922d"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada3_1.py",
+      "sha256": "e3b7d78a8cbd54c5a7fd80e9fa94f26b0ccb148928561ebedce0c39f09615ee4"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada3_2.py",
+      "sha256": "3974372f62511c0e31e5a96e675aa1f12de9ec1093c778e9b1a6de2074b71e53"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada3_3.py",
+      "sha256": "aee736ee5e9fc811b1fb515672329f798be57b140f95ba1a480f23285e364ce5"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada3_4.py",
+      "sha256": "b61b3eef522b1630eedeab617ace3c3bb2b18e79b28c9b62332adb6e077441bb"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Ada3_5.py",
+      "sha256": "8dc63a8a261d9fd050856b2001630d415da38eac30c6431ff146b6e4594bb244"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Basket_1.py",
+      "sha256": "cb02870bc2f75d9cffa970888f692878e385681e2ccb7a606e2cad4815db8ae6"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Basket_2.py",
+      "sha256": "da42a8a0df103e63792d57fd1a63db00fdfc8f39bab26f40f1c2eae34ef2ba9b"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Basket_3.py",
+      "sha256": "6b8695098b1a6d8a0ed34e8feefa350a5382a4d4fceb2f475faa213891fd6961"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Basket_4.py",
+      "sha256": "c78752264696b4bd41dccb0c44b2d5d0a9df5c8a21130d1fbbff630cdb1defde"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Chicago_1.py",
+      "sha256": "c3f3d33fac531758da3faccfd500a2abda35b87ecc169d858f5f68048ef2ab25"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Chicago_2.py",
+      "sha256": "ea43a9987a5761ab49016c0475fdecaaccfd734db0a8df78d209ee7df54c86df"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Chicago_3.py",
+      "sha256": "bbef2a324de081d117dab82f93d27189fc25832ec28192f498784db7c673fffc"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Flaredown1_1.py",
+      "sha256": "552738cebabf59cc4192b7422401e86713d828dab845a74970a32ab758c761ad"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Flaredown1_2.py",
+      "sha256": "8d70c89defc5e4ea9e9d048a60c892e91e425d462e6363a66ad670acb83b6575"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Flaredown1_3.py",
+      "sha256": "30668cb8dbbb00b454393704db8f0ba1d686d62101d8e709e34d59eb069c0a1f"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Flaredown1_4.py",
+      "sha256": "0ebc781c427f73266a5d980a11de02ed3b4e969e511b24e4f1ab3e55f7ba8505"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Jdata_1.py",
+      "sha256": "c10cea2bd42fbf24831ec2b426c578ebfa236468c81049c3de6ce04d3c66e044"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Jdata_2.py",
+      "sha256": "400e5d4f6451a3b72020bc6a03b083bae7a36a25d3fb991e1a3cbd7f015bd468"
+    },
+    {
+      "path": "upstream/benchmarks/pandas/Jdata_3.py",
+      "sha256": "f683894810aeebf70052a69f6b0bc05089105347eac8b08aa5b5063192315d81"
+    }
+  ],
+  "row_counts": [
+    2000,
+    8000,
+    32000
+  ],
+  "seeds": [
+    42,
+    20261216,
+    20261217
+  ],
+  "planned": 243,
+  "generator_sha256": "4f82a3571fb0d2b18dc79f1f2d3fe599d92175ea31f13d7d683ce62d2226cccf"
+}

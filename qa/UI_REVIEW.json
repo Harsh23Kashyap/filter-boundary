@@ -1,0 +1,26 @@
+{
+  "scope": "Native local initial review checks, not exhaustive audit",
+  "passed": [
+    "Desktop opening screenshot reviewed",
+    "20Nov_2 release mismatch and repair agreement",
+    "Flaredown1_1 new regression and actual extra witnesses",
+    "Nine config buttons",
+    "243 matrix buttons",
+    "Matrix empty-output selection updates case",
+    "Note persist across program selection",
+    "Clear note",
+    "390px document width390 with contained matrix scroll",
+    "Alternate input seed and32000rows",
+    "Download event observed",
+    "No browser error logs in scoped run"
+  ],
+  "gaps": [
+    "Download path null; exported contents not verified",
+    "No spoken screen reader",
+    "No OS reduced motion emulation",
+    "No full243case interaction replay",
+    "No measured performance score",
+    "No full contrast audit"
+  ],
+  "scientific_records_changed": false
+}

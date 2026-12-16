@@ -1,0 +1,109 @@
+{
+  "paper": "Optimal Predicate Pushdown Synthesis",
+  "version": "arXiv2604.13351v3,27April2026",
+  "pages": 45,
+  "text_lines": 2473,
+  "read_to_eof": true,
+  "text_ranges_read": [
+    [
+      1,
+      420
+    ],
+    [
+      421,
+      700
+    ],
+    [
+      701,
+      990
+    ],
+    [
+      991,
+      1270
+    ],
+    [
+      1271,
+      1540
+    ],
+    [
+      1541,
+      1810
+    ],
+    [
+      1811,
+      2090
+    ],
+    [
+      2091,
+      2473
+    ]
+  ],
+  "all_figures_qualitatively_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "figure_pages": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    21,
+    37,
+    39,
+    43
+  ],
+  "tables_text_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "proof_scope": "Read appendix arguments; not independently mechanically verified",
+  "visual_scope": "All9figures on9paperpages reviewed through3montages; no numeric digitization",
+  "upstream_commit": "c49d5f0ac8aac2beeccecba47876efb541c2030f",
+  "upstream_read": [
+    "README.md",
+    "synthesizer/dune-project",
+    "benchmarks/pandas/20Nov_1.py",
+    "benchmarks/pandas/20Nov_2.py",
+    "benchmarks/pandas/20Nov_3.py",
+    "benchmarks/pandas/20Nov_4.py",
+    "benchmarks/pandas/Ada1_1.py",
+    "benchmarks/pandas/Ada1_2.py",
+    "benchmarks/pandas/Ada1_3.py",
+    "benchmarks/pandas/Ada1_4.py",
+    "benchmarks/pandas/Ada3_1.py",
+    "benchmarks/pandas/Ada3_2.py",
+    "benchmarks/pandas/Ada3_3.py",
+    "benchmarks/pandas/Ada3_4.py",
+    "benchmarks/pandas/Ada3_5.py",
+    "benchmarks/pandas/Basket_1.py",
+    "benchmarks/pandas/Basket_2.py",
+    "benchmarks/pandas/Basket_3.py",
+    "benchmarks/pandas/Basket_4.py",
+    "benchmarks/pandas/Chicago_1.py",
+    "benchmarks/pandas/Chicago_2.py",
+    "benchmarks/pandas/Chicago_3.py",
+    "benchmarks/pandas/Flaredown1_1.py",
+    "benchmarks/pandas/Flaredown1_2.py",
+    "benchmarks/pandas/Flaredown1_3.py",
+    "benchmarks/pandas/Flaredown1_4.py",
+    "benchmarks/pandas/Jdata_1.py",
+    "benchmarks/pandas/Jdata_2.py",
+    "benchmarks/pandas/Jdata_3.py",
+    "benchmarks/pandas/datasynth.py"
+  ],
+  "upstream_partial_read": [],
+  "scientific_collection_started": false
+}

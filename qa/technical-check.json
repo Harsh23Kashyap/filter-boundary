@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "compiled_source_programs_without_executing": 27,
+  "authored_technical_fixtures": [
+    "Boolean missing-group completion",
+    "numeric int/float equivalence",
+    "duplicate multiplicity",
+    "Boolean not numeric",
+    "null equivalence"
+  ],
+  "scientific_outputs_inspected": false,
+  "first_ast_compile_failures_preserved": "qa/technical-first-failure.txt"
+}
